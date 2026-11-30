@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Male saint, unidentified</title>
+                 <editor xml:id="tp">Theocharis Petrou</editor> 
+                <editor xml:id="mx">Maria Xenaki</editor>
+                <editor xml:id="mgp">Maria G. Parani</editor>
+            </titleStmt>
+            <publicationStmt>
+                <authority>University of Cyprus - MedCyprus</authority>
+                <idno type="filename">MedCY.061.003</idno>
+                <availability>
+                    <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attributions-NonCommercial-ShareAlike 4.0 International License</licence>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository ref="locations.xml#PaphosLaboratory">Paphos, Department of Antiquities, Cyprus, Wall Painting and Woodcarving Conservation Laboratory</repository>                       
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>
+                                    <rs type="inscription-support">
+                                        <rs type="execution">Painted </rs>on a <material>plastered </material><objectType>wall surface. </objectType>Poorly preserved.</rs>
+                                    <rs type="placement-building" ref="#naos">Originally: Naos, north wall, recess, lunette</rs>
+                                    <dimensions><height>n/a</height></dimensions>
+                                </support>
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout>On either side of the figure's head</layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote>White majuscule letters against blue background. Character size varies. Lowercase omicron in superscript.
+                            </handNote>
+                        </handDesc>
+                        <decoDesc>
+                            <p><rs type="iconography" ref="#unidentified_figure">Male saint, unidentified</rs>
+                            <rs type="iconography" ref="#male"/></p>
+                        </decoDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origPlace ref="locations.xml#Tera" n="single">Tera, Saint George</origPlace>
+                            <origDate notBefore="1201" notAfter="1300" precision="medium" evidence="artistic-style">13th century</origDate>
+                        </origin>                        
+                        <provenance when="2022">
+                        </provenance>    
+                        <provenance type="observed" resp="#tp">24/08/2022</provenance>
+                    </history>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <textClass>
+                <keywords>
+                    <term type="textType" key="doc5" ref="https://ontology.inscriptiones.org/type_of_inscription/Description">caption</term>
+                </keywords>
+            </textClass>
+            <creation>transcription (Th. Petrou, G. Apeitos)</creation>
+        </profileDesc>
+    </teiHeader>
+    <facsimile>
+       <graphic rend="primary" url="061-003-01.jpg"><desc></desc></graphic>
+       <graphic url="061-003-02.jpg"><desc></desc></graphic>
+       <graphic url="061-003-03.JPG"><desc></desc></graphic>
+       <graphic url="061-003-04.JPG"><desc></desc></graphic>
+    </facsimile>
+    <text>
+        <body>
+            <div type="edition" xml:space="preserve" xml:lang="grc">
+                <ab>
+                    <cb n="a"/>
+                    <lb n="1"/><gap reason="lost" extent="unknown" unit="character" ></gap>
+                    <cb n="b"/> 
+                    <lb n="1"/><unclear>ο</unclear> πι<unclear>λ</unclear>ο
+                    <lb n="2" break="no"/><unclear>τ</unclear>α
+                    <lb n="3"/><supplied reason="lost">ὁ</supplied> <w lemma="ἅγιος"><choice><orig>α</orig><reg>ἅ</reg></choice>γι<supplied reason="lost">ος</supplied></w>
+                </ab>
+            </div>
+            <div type="apparatus">
+               <p>n/a</p>
+            </div>
+            <div type="translation">
+                <p>Saint [..?..]</p>
+            </div>
+            <div type="commentary">
+                <p>Perhaps ὁ ἅγιος was inscribed to the left of the figure, while the present inscription contains something else, possibly an epithet of the saint. The first line may begin with an Ο, followed by something resembling ΠΙΛ, with a small omicron above the Λ (or possibly an Α). The second line may begin with ΤΑ, followed by further letters that are difficult to read.</p>
+            </div>
+            <div type="bibliography">
+                 <listBibl>
+                <bibl>Unpublished</bibl>
+                </listBibl>
+                <p>bibliography of previous editions, discussion, etc.</p>
+            </div>
+        </body>
+    </text>
+</TEI>
