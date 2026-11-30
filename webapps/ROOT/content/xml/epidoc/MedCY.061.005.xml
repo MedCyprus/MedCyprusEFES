@@ -34,7 +34,7 @@
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote>PENDING.
+                            <handNote>White majuscule letters against blue background. Character size varies. Accents systematic.
                             </handNote>
                         </handDesc>
                         <decoDesc>
@@ -75,7 +75,11 @@
         <body>
             <div type="edition" xml:space="preserve" xml:lang="grc">
                 <ab>
-                    PENDING                      
+                 <cb n="a"/> 
+                    <lb n="1"/><supplied reason="lost"><choice><orig>O</orig><reg>Ὁ</reg></choice></supplied> <persName type="sacred" key="Bakchos"><w lemma="ἅγιος"><supplied reason="lost"><expan><abbr rend="supraline"><choice><orig>ά</orig><reg>ἅ</reg></choice>γ</abbr><ex>ιος</ex></expan></supplied></w>
+                 <cb n="b"/> 
+                    <lb n="1"/><name nymRef="#Βάκχος" type="forename"><choice><sic>Βά
+                    <lb n="2" break="no"/>χος</sic><corr>Βάκχος</corr></choice></name></persName>
                  </ab>
             </div>
             <div type="apparatus">
