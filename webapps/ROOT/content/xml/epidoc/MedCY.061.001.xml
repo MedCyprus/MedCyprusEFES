@@ -72,7 +72,15 @@
         <body>
             <div type="edition" xml:space="preserve" xml:lang="grc">
                 <ab>
-                    PENDING                      
+                   <cb n="a"/>
+                   <lb n="1"/>Ὁ
+                   <lb n="2"/><w lemma="ἅγιος">ἅ
+                   <lb n="3" break="no"/>γı
+                   <lb n="4" break="no"/>ος</w>
+                   <lb n="5"/> <gap reason="lost" extent="unknown" unit="character"/>α<hi rend="ligature">στ</hi>ά
+                   <lb n="6" break="no"/>
+                  <cb n="b"/>
+                  <lb n="1"/><gap reason="lost" extent="unknown" unit="character"/><unclear>ο</unclear>ι
                  </ab>
             </div>
             <div type="apparatus">
