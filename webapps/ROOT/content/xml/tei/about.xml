@@ -45,9 +45,13 @@
 
     <p><hi rend="font-weight: bold; text-decoration: underline;">Citing individual inscriptions</hi>:</p>
 
-    <p><hi rend="font-weight: bold;">Complete form</hi>: [Editor(s)], “[Inscription title],” in <hi rend="font-style: italic;">MedCyprus</hi>, [Inscription ID], [inscription permanent URL] (accessed [date]). Example: Th. Petrou, D. Sever Georgousakis, M. Xenaki, M. Parani, "Lagoudera, Panagia tou Araka or Arakiotissa. Saint Symeon with the Christ Child," in <hi rend="font-style: italic;">MedCyprus</hi>, MedCY.036.154, <ref target="https://medcyprus.ucy.ac.cy/en/inscriptions/MedCY.036.154.html">https://medcyprus.ucy.ac.cy/en/inscriptions/MedCY.036.154.html</ref> (accessed 30/11/2026).</p>
+    <p><hi rend="font-weight: bold;">Complete form</hi>:</p> 
+        <p>[Editor(s)], “[Inscription title],” in <hi rend="font-style: italic;">MedCyprus</hi>, [Inscription ID], [inscription permanent URL] (accessed [date]).</p> 
+        <p><hi rend="text-decoration: underline;">Example</hi>: Th. Petrou, D. Sever Georgousakis, M. Xenaki, M. Parani, "Lagoudera, Panagia tou Araka or Arakiotissa. Saint Symeon with the Christ Child," in <hi rend="font-style: italic;">MedCyprus</hi>, MedCY.036.154, <ref target="https://medcyprus.ucy.ac.cy/en/inscriptions/MedCY.036.154.html">https://medcyprus.ucy.ac.cy/en/inscriptions/MedCY.036.154.html</ref> (accessed 30/11/2026).</p>
 
-    <p><hi rend="font-weight: bold;">Abbreviated form</hi>: MedCyprus, [Inscription ID] (e.g., MedCyprus, MedCY.036.154)</p>
+    <p><hi rend="font-weight: bold;">Abbreviated form</hi>:</p>
+        <p>MedCyprus, [Inscription ID]</p>
+        <p><hi rend="text-decoration: underline;">Example</hi>: MedCyprus, MedCY.036.154.</p>
 
     <p>MedCyprus is a collaborative project. The complete list of the members of the Project Team is available in the <ref target="/en/texts/team.html">People</ref> section. The editors of individual inscriptions are named in the relevant inscription record.</p>
 </div>
