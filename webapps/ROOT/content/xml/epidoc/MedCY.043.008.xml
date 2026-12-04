@@ -2,7 +2,7 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>Saint Gregory the Theologian, scroll</title>
+                <title>Saint Gregory of Nazianzos, scroll</title>
                  <editor xml:id="tp">Theocharis Petrou</editor> 
                 <editor xml:id="mx">Maria Xenaki</editor>
                 <editor xml:id="mgp">Maria G. Parani</editor>
@@ -39,10 +39,10 @@
                             </handNote>
                         </handDesc>
                         <decoDesc>
-                            <p><rs type="iconography" ref="#GregoryNazianzenos">Gregory the Theologian</rs>
-                            <rs type="iconography" ref="#prelate"/>
-                            <rs type="iconography" ref="#male"/>
-                            <rs type="iconography" ref="#scroll"/>
+                            <p><rs type="iconography" ref="#GregoryNazianzenos">Gregory of Nazianzos</rs>
+                              <rs type="iconography" ref="#prelate"/>
+                                <rs type="iconography" ref="#male"/>
+                                <rs type="iconography" ref="#scroll"/>
                             </p>
                         </decoDesc>
                     </physDesc>
