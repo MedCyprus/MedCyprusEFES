@@ -35,7 +35,7 @@
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote>PENDING Letter height: <height unit="cm">2</height>
+                            <handNote>PENDING. Letter height: <height unit="cm">2</height>
                             </handNote>
                         </handDesc>
                          <decoDesc>
@@ -63,11 +63,11 @@
                     <term type="textType" key="doc5" ref="https://ontology.inscriptiones.org/type_of_inscription/Description">caption</term>
                 </keywords>
             </textClass>
-            <creation>transcription (Th. Petrou)</creation>
+            <creation>transcription (Th. Petrou), archival photos (Department of Antiquities, Cyprus, Photographic Archive)</creation>
         </profileDesc>
     </teiHeader>
     <facsimile>
-         <graphic rend="primary" url="041-001-01.jpg"><desc></desc></graphic>
+         <graphic rend="primary" url="041-001-01.jpg"><desc>(© Department of Antiquities, Cyprus, 1977)</desc></graphic>
         <graphic url="041-001-02.JPG"><desc></desc></graphic>
     </facsimile>
     <text>
