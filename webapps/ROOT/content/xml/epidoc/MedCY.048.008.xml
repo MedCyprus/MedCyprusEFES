@@ -35,7 +35,7 @@
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote>White majuscule letters against blue background. Character size varies.TH joined in ligature. Accents and breathings non systematic. Letter height: <height unit="cm">3-5</height>
+                            <handNote>White majuscule letters against blue background. Character size varies. TH joined in ligature. Accents and breathings non systematic. Letter height: <height unit="cm">3-5</height>
                             </handNote>
                         </handDesc>
                          <decoDesc>
@@ -66,9 +66,9 @@
         </profileDesc>
     </teiHeader>
     <facsimile>
-        <graphic rend="primary" url="048-008-01.JPG"><desc>Saint Nicholas, inscription</desc></graphic>
-        <graphic url="048-008-02.JPG"><desc>Saint Nicholas, inscription detail</desc></graphic>
-        <graphic url="048-008-03.JPG"><desc>Saint Nicholas, inscription detail</desc></graphic>
+        <graphic rend="primary" url="048-008-01.JPG"><desc></desc></graphic>
+        <graphic url="048-008-02.JPG"><desc></desc></graphic>
+        <graphic url="048-008-03.JPG"><desc></desc></graphic>
     </facsimile>
     <text>
         <body>
@@ -86,7 +86,7 @@
                      <lb n="3" break="no"/>λα
                     <lb n="4" break="no"/>ο
                      <lb n="5" break="no"/>ς</name></persName>
-                     <lb n="6"/><addName type="epithet" key="Myra"><choice><orig>ὀ</orig><reg>ὁ</reg></choice> <choice><orig>ε</orig><reg>ἐ</reg></choice>ν <hi rend="ligature">τη</hi> <placeName ref="mentioned_places.xml#Myra">Μ<unclear>η</unclear>ρ<unclear>η</unclear></placeName></addName> 
+                     <lb n="6"/><addName type="epithet" key="Myra"><choice><orig>ὀ</orig><reg>ὁ</reg></choice> <choice><orig>ε</orig><reg>ἐ</reg></choice>ν <choice><sic><hi rend="ligature">τ<choice><orig>η</orig><reg>ῇ</reg></choice></hi></sic><corr>τοῖς</corr></choice> <placeName ref="mentioned_places.xml#Myra"><choice><sic>Μ<choice><orig>ῆ</orig><reg>ή</reg></choice>ρ<unclear>η</unclear><supplied reason="lost">ς</supplied></sic><corr>Μύροις</corr></choice></placeName></addName> 
                  </ab>
             </div>
             <div type="apparatus">
