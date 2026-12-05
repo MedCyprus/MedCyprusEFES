@@ -34,7 +34,7 @@
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote>White majuscule letters against blue background. ΡΗ joined in ligature. Letter height: <height unit="cm">4</height>
+                            <handNote>White majuscule letters against blue background. ΓΗ and ΡΗ joined in ligature. Systematic use of triangular serifs. Letter height: <height unit="cm">4</height>
                             </handNote>
                         </handDesc>
                          <decoDesc>
@@ -73,7 +73,7 @@
         <body>
             <div type="edition" xml:space="preserve" xml:lang="grc">
               <ab>
-                    <lb n="1"/><choice><orig>Η</orig><reg>Ἡ</reg></choice> <persName type="sacred" key="Marina"><w lemma="ἁγία"><choice><orig>α</orig><reg>ἁ</reg></choice>γ<supplied reason="lost">ί</supplied>α</w><milestone unit="figure"/><name type="forename" nymRef="#Μαρίνα"><choice><sic>Μα<hi rend="ligature">ρή</hi>να</sic><corr>Μαρίνα</corr></choice></name></persName>          
+                    <lb n="1"/><choice><orig>Η</orig><reg>Ἡ</reg></choice> <persName type="sacred" key="Marina"><w lemma="ἁγία"><choice><orig>α</orig><reg>ἁ</reg></choice><hi rend="ligature">γ<unclear>ή</unclear></hi>α</w><milestone unit="figure"/><name type="forename" nymRef="#Μαρίνα"><choice><sic>Μα<hi rend="ligature">ρή</hi>να</sic><corr>Μαρίνα</corr></choice></name></persName>          
                  </ab>
             </div>
             <div type="apparatus">
