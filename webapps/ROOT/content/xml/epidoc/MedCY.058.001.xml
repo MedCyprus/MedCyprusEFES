@@ -26,7 +26,7 @@
                                     <rs type="inscription-support">
                                         <rs type="execution">Painted</rs> on a <material>plastered</material> <objectType>wall surface. </objectType>Poorly preserved.</rs>
                                     <rs type="placement-building" ref="#naos">Naos, soffit of arch connecting southwest pier to the west wall, east part</rs>
-                                    <dimensions><height>n/a</height></dimensions>
+                                    <dimensions unit="cm" scope="text"><height>65</height><width>32-53</width></dimensions>
                                 </support> 
                             </supportDesc>
                             <layoutDesc>
@@ -34,7 +34,7 @@
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote>Brown majuscule letters against white background. Character size varies. Middle dots following words. Absence of accents and breathings.
+                            <handNote>Brown majuscule letters against light ochre background. Character size varies. Middle dots following words. Absence of accents and breathings. Letter height: <height unit="cm">0.5-2</height>
                             </handNote>
                         </handDesc>
                          <decoDesc>
@@ -60,7 +60,7 @@
                     <term type="textType" key="doc19">biographical(?)</term>
                 </keywords>
             </textClass>
-            <creation>transcription (Th. Petrou), publications</creation>
+            <creation>transcription (Th. Petrou), publication</creation>
         </profileDesc>
     </teiHeader>
     <facsimile>
@@ -93,7 +93,6 @@
             <div type="bibliography">
                  <listBibl>
                 <bibl><ptr target="#Papacostas2002"/>, <citedRange>42-64</citedRange></bibl>
-                <bibl><ptr target="#Metcalf2009"/>, <citedRange>226, 255, 257, 268, 507</citedRange></bibl>
                 </listBibl>
                 <p>bibliography of previous editions, discussion, etc.</p>
             </div>
