@@ -1024,6 +1024,12 @@
                     <idno type="wikidata">https://www.wikidata.org/wiki/Q116026227</idno>                   
                 </person>
                 
+                <person xml:id="Melane">
+                    <persName xml:lang="grc">Μελάνη</persName>
+                    <persName xml:lang="en">Melane</persName>
+                    <idno type="wikidata">https://www.wikidata.org/wiki/Q271668</idno>                   
+                </person>
+                
                 <person xml:id="MeletiosAntioch">
                     <persName xml:lang="grc">Μελέτιος Ἀντιοχείας</persName>
                     <persName xml:lang="en">Meletios of Antioch</persName> 
