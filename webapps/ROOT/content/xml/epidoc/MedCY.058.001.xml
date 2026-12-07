@@ -2,9 +2,8 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>Biographical inscription (?)</title>
+                <title>Biographical inscription(?)</title>
                 <editor xml:id="tp">Theocharis Petrou</editor>
-                <editor xml:id="ds">Deniz Sever Georgousakis</editor>
                 <editor xml:id="mx">Maria Xenaki</editor>
                 <editor xml:id="mgp"> Maria G. Parani</editor>
             </titleStmt>
@@ -25,21 +24,21 @@
                             <supportDesc>
                                 <support>
                                     <rs type="inscription-support">
-                                        <rs type="execution">Painted</rs> on a <material>plastered</material> <objectType>wall surface</objectType></rs>
-                                    <rs type="placement-building" ref="#naos">Naos, soffit of arch connecting southwestern pier to the west wall, east part</rs>
-                                    <dimensions><height>n/a</height></dimensions>
+                                        <rs type="execution">Painted</rs> on a <material>plastered</material> <objectType>wall surface. </objectType>Poorly preserved.</rs>
+                                    <rs type="placement-building" ref="#naos">Naos, soffit of arch connecting southwest pier to the west wall, east part</rs>
+                                    <dimensions unit="cm" scope="text"><height>65</height><width>32-53</width></dimensions>
                                 </support> 
                             </supportDesc>
                             <layoutDesc>
-                                <layout>West face of the southwestern pier</layout>
+                                <layout>West face of the southwest pier</layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote>PENDING.
+                            <handNote>Brown majuscule letters against light ochre background. Character size varies. Middle dots following words. Absence of accents and breathings. Letter height: <height unit="cm">0.5-2</height>
                             </handNote>
                         </handDesc>
                          <decoDesc>
-                            <p>...</p>
+                            <p><rs type="iconography">None</rs></p>
                         </decoDesc>
                     </physDesc>
                     <history>
@@ -61,11 +60,19 @@
                     <term type="textType" key="doc19">biographical(?)</term>
                 </keywords>
             </textClass>
-            <creation>transcription (Th. Petrou), publications</creation>
+            <creation>transcription (Th. Petrou), publication</creation>
         </profileDesc>
     </teiHeader>
     <facsimile>
-        <graphic url="..."/>
+         <graphic rend="primary" url="058-001-01.jpg"><desc></desc></graphic>
+        <graphic url="058-001-02.jpg"><desc></desc></graphic>
+        <graphic url="058-001-03.JPG"><desc></desc></graphic>
+        <graphic url="058-001-04.JPG"><desc></desc></graphic>
+        <graphic url="058-001-05.JPG"><desc></desc></graphic>
+        <graphic url="058-001-06.JPG"><desc></desc></graphic>
+        <graphic url="058-001-07.JPG"><desc></desc></graphic>
+        <graphic url="058-001-08.JPG"><desc></desc></graphic>
+        <graphic url="058-001-09.JPG"><desc></desc></graphic>
     </facsimile>
     <text>
         <body>
@@ -85,7 +92,7 @@
             </div>
             <div type="bibliography">
                  <listBibl>
-                <bibl>PENDING</bibl>
+                <bibl><ptr target="#Papacostas2002"/>, <citedRange>42-64</citedRange></bibl>
                 </listBibl>
                 <p>bibliography of previous editions, discussion, etc.</p>
             </div>

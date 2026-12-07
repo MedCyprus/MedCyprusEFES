@@ -2568,7 +2568,6 @@
                     <idno type="geonames">https://www.geonames.org/19752/agios-prokopios.html</idno>
                     <listBibl type="inscriptions">
                         <bibl><ptr target="bibliography.xml#Papacostas2002"/></bibl>
-                        <bibl><ptr target="bibliography.xml#Metcalf2009"/><citedRange>226</citedRange></bibl>
                     </listBibl>
                     <listBibl type="monument">
                         <bibl><ptr target="bibliography.xml#Jeffery1918"/><citedRange>241</citedRange></bibl>
@@ -2576,7 +2575,7 @@
                         <bibl><ptr target="bibliography.xml#Hadjichristofi1997"/></bibl>
                         <bibl><ptr target="bibliography.xml#Papacostas2002"/></bibl>
                         <bibl><ptr target="bibliography.xml#Chotzakoglou2005"/><citedRange>489, 490, 493, 513, 532, 576, 682</citedRange></bibl>
-                        <bibl><ptr target="bibliography.xml#Metcalf2009"/><citedRange>226</citedRange></bibl>
+                        <bibl><ptr target="bibliography.xml#Metcalf2009"/><citedRange>226, 255, 257, 268, 507</citedRange></bibl>
                         <bibl><ptr target="bibliography.xml#Papageorgiou2010"/><citedRange>406-09</citedRange></bibl>
                         <bibl><ptr target="bibliography.xml#MKE"/><citedRange>16: 213-14</citedRange></bibl>
                     </listBibl>

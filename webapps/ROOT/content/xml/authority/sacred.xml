@@ -1370,6 +1370,12 @@
                     <idno type="wikidata">n/a</idno>                   
                 </person>
                 
+                <person xml:id="UnidentifiedStylite">
+                    <persName xml:lang="grc" type="epithet" subtype="UnidentifiedStylite" key="Stylites">Στυλίτης</persName>
+                    <persName xml:lang="en" type="epithet" subtype="UnidentifiedStylite" key="Stylites">Stylite</persName>
+                    <idno type="wikidata">n/a</idno>                   
+                </person>
+                
                 <person xml:id="SymeonStyliteYounger">
                     <persName xml:lang="grc">Συμεών ὁ Στυλίτης ὁ Νέος </persName>
                     <persName xml:lang="en">Symeon the Stylite the Younger</persName>
