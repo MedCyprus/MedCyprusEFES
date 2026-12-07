@@ -24,8 +24,8 @@
                             <supportDesc>
                                 <support>
                                     <rs type="inscription-support">
-                                        <rs type="execution">Painted</rs> on a <material>plastered</material> <objectType>wall surface</objectType></rs>
-                                    <rs type="placement-building" ref="#naos">Naos, southwestern pier, soffit of arch connecting western pier to the west wall, east half</rs>
+                                        <rs type="execution">Painted</rs> on a <material>plastered</material> <objectType>wall surface. </objectType>Poorly preserved.</rs>
+                                    <rs type="placement-building" ref="#naos">Naos, southwest pier, soffit of arch connecting western pier to the west wall, east half</rs>
                                     <dimensions><height>n/a</height></dimensions>
                                 </support> 
                             </supportDesc>
@@ -34,11 +34,15 @@
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote>PENDING. Letter height: <height unit="cm">4-5.5</height>
+                            <handNote>White majuscule letters against red background. Character size varies. Eta in superscript. MHP and ΗΚ joined in ligature. Wavy, horizontal abbreviation mark above ΜΗΡ ΘΥ. Accents and breathings with errors. Letter height: <height unit="cm">4-5.5</height>
                             </handNote>
                         </handDesc>
                          <decoDesc>
-                            <p>... <rs type="iconography" ref="#VirginKykkotissa">Virgin Kykkotissa</rs></p>
+                            <p><rs type="iconography" ref="#VirginKykkotissa">Virgin Kykkotissa</rs>                                          
+                                <rs type="iconography" ref="#female"/>
+                                <rs type="iconography" ref="#Christ"/>
+                                <rs type="iconography" ref="#ChristChild"/>
+                            </p>
                         </decoDesc>
                     </physDesc>
                     <history>
@@ -59,31 +63,34 @@
                     <term type="textType" key="doc5" ref="https://ontology.inscriptiones.org/type_of_inscription/Description">caption</term>
                 </keywords>
             </textClass>
-            <creation>transcription (Th. Petrou), publication</creation>
+            <creation>transcription (Th. Petrou)</creation>
         </profileDesc>
     </teiHeader>
     <facsimile>
-        <graphic url="..."/>
+         <graphic rend="primary" url="038-001-01.JPG"><desc></desc></graphic>
+        <graphic url="038-001-02.JPG"><desc></desc></graphic>
+        <graphic url="038-001-03.JPG"><desc></desc></graphic>
     </facsimile>
     <text>
         <body>
             <div type="edition" xml:space="preserve" xml:lang="grc">
               <ab>
-                   PENDING
+                   <lb n="1"/><persName type="sacred" key="MeterTheou"><w lemma="μήτηρ"><hi rend="ligature"><expan><abbr rend="supraline">Μή</abbr><ex>τη</ex><abbr rend="supraline">ρ</abbr></expan></hi></w> <milestone unit="figure"/><w lemma="θεός"><expan><abbr rend="supraline">Θ</abbr><ex>εο</ex><abbr rend="supraline">ῦ</abbr></expan></w></persName>
+                  <lb n="2"/><hi rend="ligature" xml:id="lig1">ἡ</hi>  <addName type="epithet" key="Kykkotissa"><choice><sic><hi rend="ligature" xml:id="lig2"> Κ</hi><join target="#lig1 #lig2"/>ικκη<choice><orig>ὁ</orig><reg>ό</reg></choice>τ<supplied reason="lost">ι</supplied> <milestone unit="figure"/>σσα</sic><corr>Κυκκώτισσα</corr></choice></addName>
                  </ab>
             </div>
             <div type="apparatus">
-               <p>PENDING</p>
+               <p>n/a</p>
             </div>
             <div type="translation">
                 <p>Mother of God, Kykkotissa</p>
             </div>
             <div type="commentary">
-                <p>PENDING</p>
+                <p>No comment</p>
             </div>
             <div type="bibliography">
                  <listBibl>
-                <bibl>PENDING</bibl>
+                <bibl>Unpublished</bibl>
                 </listBibl>
                 <p>bibliography of previous editions, discussion, etc.</p>
             </div>
