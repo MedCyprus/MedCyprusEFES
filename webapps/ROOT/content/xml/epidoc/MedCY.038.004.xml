@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="http://epidoc.stoa.org/schema/latest/tei-epidoc.rng" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:space="preserve" xml:lang="en">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Saint Anastasia the Poison-curer (Pharmakolytria)</title>
+                <editor xml:id="tp">Theocharis Petrou</editor>
+                <editor xml:id="mx">Maria Xenaki</editor>
+                <editor xml:id="mgp"> Maria G. Parani</editor>
+            </titleStmt>
+            <publicationStmt>
+                <authority>University of Cyprus - MedCyprus</authority>
+                <idno type="filename">MedCY.038.004</idno>
+                <availability>
+                  <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attributions-NonCommercial-ShareAlike 4.0 International License</licence>    
+                </availability>
+            </publicationStmt>
+            <sourceDesc>
+                <msDesc>
+                    <msIdentifier>
+                        <repository>n/a</repository>
+                    </msIdentifier>
+                    <physDesc>
+                        <objectDesc>
+                            <supportDesc>
+                                <support>
+                                    <rs type="inscription-support">
+                                        <rs type="execution">Painted</rs> on a <material>plastered</material> <objectType>wall surface. </objectType>Partially preserved.</rs>
+                                    <rs type="placement-building" ref="#naos">Naos, southwest pier, soffit of arch connecting western pier to the west wall, west half, next to Saint Melane</rs>
+                                    <dimensions><height>n/a</height></dimensions>
+                                </support> 
+                            </supportDesc>
+                            <layoutDesc>
+                                <layout>On either side of the figure's head</layout>
+                            </layoutDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <handNote>White majuscule letters against blue background. Character size varies. Eta with its crossbar crossed; tau with a top bar terminating in serifs at either end; gamma and omega in superscript. ΑΝ, ΣΤ and ΤΡ joined in ligature. Systematic use of triangular serifs. Accents and breathings systematic with errors. Letter height: <height unit="cm">4</height>
+                            </handNote>
+                        </handDesc>
+                         <decoDesc>
+                            <p><rs type="iconography" ref="#AnastasiaPharmakolytria">Anastasia the Poison-curer (Pharmakolytria)</rs>
+                                  <rs type="iconography" ref="#female"/>  
+                                  <rs type="iconography" ref="#martyr"/></p>
+                        </decoDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origPlace ref="locations.xml#Letymvou" n="1st">Letymvou, Saints Kyrikos and Julitta</origPlace>
+                            <origDate notBefore="1201" notAfter="1300" precision="medium" evidence="artistic-style">13th century</origDate>
+                        </origin>
+                        <provenance when="2022">
+                        </provenance>    
+                        <provenance type="observed" resp="#tp">16/06/2022</provenance>
+                    </history>
+                </msDesc>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <textClass>
+                <keywords>
+                    <term type="textType" key="doc5" ref="https://ontology.inscriptiones.org/type_of_inscription/Description">caption</term>
+                </keywords>
+            </textClass>
+            <creation>transcription (Th. Petrou)</creation>
+        </profileDesc>
+    </teiHeader>
+    <facsimile>
+         <graphic rend="primary" url="038-004-01.JPG"><desc></desc></graphic>
+    </facsimile>
+    <text>
+        <body>
+            <div type="edition" xml:space="preserve" xml:lang="grc">
+              <ab>
+                  <cb n="a"/> 
+                  <lb n="1"/>Ἡ <persName type="sacred" key="AnastasiaPharmakolytria"><w lemma="ἁγια"><expan><abbr rend="supraline"><choice><orig>ἀ</orig><reg>ἁ</reg></choice>γ</abbr><ex>ία</ex></expan></w>
+                 <cb n="b"/> 
+                 <lb n="1"/><name type="forename" nymRef="#Ἀναστασία"><hi rend="ligature"><choice><orig>Ἁ</orig><reg>Ἀ</reg></choice>ν</hi>α<hi rend="ligature">στ</hi>α
+                 <lb n="2" break="no"/>σή
+                 <lb n="3" break="no"/>α</name>
+                   <cb n="a"/>   
+                   <lb n="1"/>ἡ <addName type="epithet" key="Poison-curer"><w lemma="φαρμακολύτρια"><choice><sic>Φ<unclear>α</unclear><supplied reason="lost">ρμα</supplied>
+                   <lb n="2" break="no"></lb>
+                   <cb n="b"/>
+                   <lb n="1"/>κωλ<choice><orig>ῦ</orig><reg>ύ</reg></choice><hi rend="ligature">τρ</hi>η
+                   <lb n="2" break="no"/>α</sic><corr>Φαρμακολύτρια</corr></choice></w></addName></persName>
+               </ab>
+            </div>
+            <div type="apparatus">
+               <p>n/a</p>
+            </div>
+            <div type="translation">
+                <p>Saint Anastasia the Poison-curer (Pharmakolytria)</p>
+            </div>
+            <div type="commentary">
+                <p>No comment</p>
+            </div>
+            <div type="bibliography">
+                 <listBibl>
+                <bibl>Unpublished</bibl>
+                </listBibl>
+                <p>bibliography of previous editions, discussion, etc.</p>
+            </div>
+        </body>
+    </text>
+</TEI>
