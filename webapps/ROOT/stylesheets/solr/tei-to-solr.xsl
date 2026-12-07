@@ -23,6 +23,14 @@
     </add>
   </xsl:template>
   
+  <xsl:template match="tei:msDesc//tei:handDesc/tei:handNote"
+    mode="document-metadata" name="field_handNote">
+      <field name="handNote">
+        <xsl:value-of select="normalize-space(.)" />
+      </field>
+  </xsl:template>
+  
+  
   <xsl:template match="//tei:term[@type='textType']" mode="facet_inscription_type">
     <!--<xsl:variable name="id" select="substring-after(@key, '#')"/>-->
     <xsl:variable name="id" select="@key"/>
@@ -254,6 +262,7 @@
     <xsl:call-template name="field_iconography_individual_figures"/>
     <xsl:call-template name="field_iconography_individual_figures_categories"/>
     <xsl:call-template name="field_iconography_structures_objects_symbols"/>
+    <xsl:call-template name="field_handNote"/>
   </xsl:template>
   
   <xsl:template name="field_inscription_type">

@@ -292,6 +292,8 @@
      multiValued="false" stored="true" indexed="true" />
    <field name="index_placenames_gazetteer" type="string" required="false"
      multiValued="false" stored="true" indexed="true" />
+   <field name="handNote" type="text_general" required="false"
+     multiValued="true" stored="false" indexed="true" />
    <!-- Concordance fields. -->
    <field name="concordance_bibliography_ref" stored="true" indexed="true"
           multiValued="false" required="false" type="string" />
@@ -314,7 +316,7 @@
         (implemented via copyField further on in this schema -->
    <field name="text" type="text_general" indexed="true"
           stored="false" multiValued="true"/>
-
+   <copyField source="handNote" dest="text" maxChars="3000"/>
    <!-- catchall text field that indexes tokens both normally and in
         reverse for efficient leading wildcard queries. -->
    <field name="text_rev" type="text_general_rev" indexed="true"
