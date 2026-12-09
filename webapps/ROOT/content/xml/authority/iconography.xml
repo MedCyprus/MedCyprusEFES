@@ -249,6 +249,9 @@
                 <item xml:id="Ambrosios">
                     <term xml:lang="en">Ambrosios</term>
                 </item>
+                <item xml:id="AnastasiaOfRome">
+                    <term xml:lang="en">Anastasia of Rome</term>
+                </item>
                 <item xml:id="AnastasiaPharmakolytria">
                     <term xml:lang="en">Anastasia the Poison-curer (Pharmakolytria) </term>
                 </item>
@@ -659,9 +662,6 @@
                 <item xml:id="Maura">
                     <term xml:lang="en">Maura</term>
                 </item>
-                <item xml:id="Melane">
-                    <term xml:lang="en">Melane</term>
-                </item>
                 <item xml:id="MaryOfEgypt">
                     <term xml:lang="en">Mary of Egypt</term>
                 </item>
@@ -932,8 +932,8 @@
                 <item xml:id="VirginHodegetria">
                     <term xml:lang="en">Virgin Hodegetria</term>
                 </item>
-                <item xml:id="VirginKykkotissa">
-                    <term xml:lang="en">Virgin Kykkotissa</term>
+                <item xml:id="VirginKykkiotissa">
+                    <term xml:lang="en">Virgin Kykkiotissa</term>
                 </item>
                 <item xml:id="VirginMercy">
                     <term xml:lang="en">Virgin of Mercy</term>
