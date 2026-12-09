@@ -1063,8 +1063,8 @@
                     <persName xml:lang="en" type="epithet" subtype="MeterTheou" key="Gorgoepikoos">Gorgoepekoos / Quick to listen</persName>
                     <persName xml:lang="grc" type="epithet" subtype="MeterTheou" key="kecharitomene">Κεχαριτωμένη</persName>
                     <persName xml:lang="en" type="epithet" subtype="MeterTheou" key="kecharitomene">Kecharitomene / Full of grace</persName>
-                    <persName xml:lang="grc" type="epithet" subtype="MeterTheou" key="Kykkotissa">Κυκκώτισσα / τοῦ Κύκκου</persName>
-                    <persName xml:lang="en" type="epithet" subtype="MeterTheou" key="Kykkotissa">Kykkotissa / of Kykkos</persName>
+                    <persName xml:lang="grc" type="epithet" subtype="MeterTheou" key="Kykkiotissa">Κυκκιώτισσα</persName>
+                    <persName xml:lang="en" type="epithet" subtype="MeterTheou" key="Kykkiotissa">Kykkiotissa / of Kykkos</persName>
                     <persName xml:lang="grc" type="epithet" subtype="MeterTheou" key="Pantanassa">Παντάνασσα</persName>
                     <persName xml:lang="en" type="epithet" subtype="MeterTheou" key="Pantanassa">Pantanassa / Queen of all</persName>
                     <persName xml:lang="grc" type="epithet" subtype="MeterTheou" key="Phorbiotissa">Φορβιώτισσα</persName>
@@ -1577,6 +1577,14 @@
                     <persName xml:lang="en" type="epithet" subtype="UnidentifiedMartyr" key="Kotyryotes">Kotyryotes</persName>
                     <idno type="wikidata">Not listed</idno>                   
                 </person>
+                
+                <!--<person xml:id="UnidentifiedFemaleMonastic">
+                    <persName xml:lang="grc">n/a</persName>
+                    <persName xml:lang="en">Unidentified female monastic</persName>
+                    <persName xml:lang="grc" type="epithet" subtype="UnidentifiedFemaleMonastic" key="Romaia">Ῥωμαία</persName>
+                    <persName xml:lang="en" type="epithet" subtype="UnidentifiedFemaleMonastic" key="Romaia">Romaia / of Rome</persName>
+                    <idno type="wikidata">Not listed</idno>                   
+                </person>-->
                 
                 <person xml:id="Victor">
                     <persName xml:lang="grc">Βίκτωρ</persName>
