@@ -2,7 +2,7 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>Virgin Kykkotissa</title>
+                <title>Virgin Kykkiotissa</title>
                 <editor xml:id="tp">Theocharis Petrou</editor>
                 <editor xml:id="mx">Maria Xenaki</editor>
                 <editor xml:id="mgp"> Maria G. Parani</editor>
@@ -38,7 +38,7 @@
                             </handNote>
                         </handDesc>
                          <decoDesc>
-                            <p><rs type="iconography" ref="#VirginKykkotissa">Virgin Kykkotissa</rs>                                          
+                            <p><rs type="iconography" ref="#VirginKykkiotissa">Virgin Kykkiotissa</rs>                                          
                                 <rs type="iconography" ref="#female"/>
                                 <rs type="iconography" ref="#Christ"/>
                                 <rs type="iconography" ref="#ChristChild"/>
