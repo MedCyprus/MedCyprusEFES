@@ -2,7 +2,7 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>Prophet Jeremiah, scroll</title>
+                <title>Prophet Jeremiah(?), scroll</title>
                 <editor xml:id="tp">Theocharis Petrou</editor>
                 <editor xml:id="mx">Maria Xenaki</editor>
                 <editor xml:id="mgp"> Maria G. Parani</editor>
@@ -34,11 +34,11 @@
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote>Black majuscule letters against white background. Nu in suprescript. ΤΟΥ joined in ligature. Accents and breathings systematic.
+                            <handNote>Black majuscule letters against white background. Nu in superscript. ΤΟΥ joined in ligature. Accents and breathings systematic.
                             </handNote>
                         </handDesc>
                          <decoDesc>
-                            <p><rs type="iconography" ref="#Jeremiah">Jeremiah</rs>
+                            <p><rs type="iconography" ref="#Jeremiah">Jeremiah(?)</rs>
                             <rs type="iconography" ref="#prophet"/> 
                             <rs type="iconography" ref="#male"/>   
                             <rs type="iconography" ref="#scroll"/>
