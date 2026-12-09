@@ -2,7 +2,7 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>Saint, unidentified, scroll</title>
+                <title>Male saint, unidentified, scroll</title>
                 <editor xml:id="tp">Theocharis Petrou</editor>
                 <editor xml:id="mx">Maria Xenaki</editor>
                 <editor xml:id="mgp"> Maria G. Parani</editor>
@@ -39,7 +39,8 @@
                             </handNote>
                         </handDesc>
                          <decoDesc>
-                            <p><rs type="iconography" ref="#unidentified_figure">Saint, unidentified</rs>
+                            <p><rs type="iconography" ref="#unidentified_figure">Male saint, unidentified</rs>
+                                <rs type="iconography" ref="#male"/>
                                 <rs type="iconography" ref="#scroll"/>
                             </p>
                         </decoDesc>
