@@ -81,9 +81,9 @@
                  <lb n="6"/><supplied reason="lost">Ἀ</supplied><unclear>ν</unclear>α
                 <lb n="7" break="no"/><supplied reason="lost">στα</supplied>
                 <lb n="8" break="no"/><supplied reason="lost">σία</supplied>
-                <lb n="9"/>ἡ <addName type="epithet" key="Romaia"><choice><sic><supplied reason="lost">Ρ</supplied>ω
+                <lb n="9"/>ἡ <placeName ref="mentioned_places.xml#Rome"><addName type="epithet" key="Romaia"><choice><sic><supplied reason="lost">Ρ</supplied>ω
                 <cb n="b"/> 
-                <lb n="1"/>μέα</sic><corr>Ῥωμαία</corr></choice></addName></persName>
+                <lb n="1"/>μέα</sic><corr>Ῥωμαία</corr></choice></addName></placeName></persName>
                </ab>
             </div>
             <div type="apparatus">
