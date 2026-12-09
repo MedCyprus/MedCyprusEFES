@@ -101,6 +101,14 @@
                     <idno type="wikidata">https://www.wikidata.org/wiki/Q473349</idno>                   
                 </person>
                 
+                <person xml:id="AnastasiaOfRome">
+                    <persName xml:lang="grc">Ἀναστασία ἡ Ῥωμαία</persName>
+                    <persName xml:lang="en">Anastasia of Rome</persName>
+                    <persName xml:lang="grc" type="epithet" subtype="AnastasiaOfRome" key="Romaia">Ῥωμαία</persName>
+                    <persName xml:lang="en" type="epithet" subtype="AnastasiaOfRome" key="Romaia">Romaia / of Rome</persName>
+                    <idno type="wikidata">https://www.wikidata.org/wiki/Q3615079</idno>                   
+                </person>
+                
                 <person xml:id="AnastasiaPharmakolytria">
                     <persName xml:lang="grc">Ἀναστασία</persName>
                     <persName xml:lang="en">Anastasia</persName>
