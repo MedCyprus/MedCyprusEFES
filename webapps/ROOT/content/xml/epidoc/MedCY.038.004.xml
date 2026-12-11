@@ -72,7 +72,7 @@
             <div type="edition" xml:space="preserve" xml:lang="grc">
               <ab>
                   <cb n="a"/> 
-                  <lb n="1"/>Ἡ <persName type="sacred" key="AnastasiaPharmakolytria"><w lemma="ἁγια"><expan><abbr rend="supraline"><choice><orig>ἀ</orig><reg>ἁ</reg></choice>γ</abbr><ex>ία</ex></expan></w>
+                  <lb n="1"/>Ἡ <persName type="sacred" key="AnastasiaPharmakolytria"><w lemma="ἅγιος"><expan><abbr rend="supraline"><choice><orig>ἀ</orig><reg>ἁ</reg></choice>γ</abbr><ex>ία</ex></expan></w>
                  <cb n="b"/> 
                  <lb n="1"/><name type="forename" nymRef="#Ἀναστασία"><hi rend="ligature"><choice><orig>Ἁ</orig><reg>Ἀ</reg></choice>ν</hi>α<hi rend="ligature">στ</hi>α
                  <lb n="2" break="no"/>σή
