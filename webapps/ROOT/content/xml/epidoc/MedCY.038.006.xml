@@ -76,7 +76,7 @@
             <div type="edition" xml:space="preserve" xml:lang="grc">
               <ab>
                   <cb n="a"/> 
-                  <lb n="1"/><choice><orig>Η</orig><reg>Ἡ</reg></choice> <w lemma="ἁγια"><expan><abbr rend="supraline"><choice><orig>α</orig><reg>ἁ</reg></choice><supplied reason="lost">γ</supplied></abbr><ex>ία</ex></expan></w>
+                  <lb n="1"/><choice><orig>Η</orig><reg>Ἡ</reg></choice> <w lemma="ἅγιος"><expan><abbr rend="supraline"><choice><orig>α</orig><reg>ἁ</reg></choice><supplied reason="lost">γ</supplied></abbr><ex>ία</ex></expan></w>
                  <lb n="2"/><gap reason="lost" extent="unknown" unit="character"></gap>
                  <lb n="3" break="no"/>ΑΡ
                 <lb n="4" break="no"/><gap reason="lost" extent="unknown" unit="character"></gap>
