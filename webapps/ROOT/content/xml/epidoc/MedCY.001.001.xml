@@ -2,9 +2,8 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>Saint Theodosios the Cenobiarch</title>
+                <title>Saint Peter</title>
                 <editor xml:id="tp">Theocharis Petrou</editor>
-                 <editor xml:id="ds">Deniz Sever Georgousakis</editor>
                 <editor xml:id="mx">Maria Xenaki</editor>
                 <editor xml:id="mgp"> Maria G. Parani</editor>
             </titleStmt>
@@ -25,24 +24,24 @@
                             <supportDesc>
                                 <support>
                                     <rs type="inscription-support">
-                                        <rs type="execution">Painted</rs> on a <material>plastered</material> <objectType>wall surface</objectType></rs>
-                                    <rs type="placement-building" ref="#naos">Naos, north crossarm, east wall, first figure from the right</rs>
+                                        <rs type="execution">Painted</rs> on a <material>plastered</material> <objectType>wall surface. </objectType>Poorly preserved.</rs>
+                                    <rs type="placement-building" ref="#naos">Naos, west crossarm, north wall, lower register, first figure from the left</rs>
                                     <dimensions><height>n/a</height></dimensions>
                                 </support>
                             </supportDesc>
                             <layoutDesc>
-                                <layout>On either side of the saint's head</layout>
+                                <layout>On either side of the figure's head</layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote>PENDING. Letter height: <height unit="cm">2-3</height>
+                            <handNote>White majuscule letters against blue background. Character size varies. Letter height: <height unit="cm">4-4.5</height>
                             </handNote>
                         </handDesc>
                          <decoDesc>
-                            <p><rs type="iconography" ref="#TheodosiosCenobiarch">Theodosios the Cenobiarch</rs>                                   
-                                   <rs type="iconography" ref="#monastic"/>
-                                   <rs type="iconography" ref="#male"/>
-                            </p>
+                            <p><rs type="iconography" ref="#Peter">Peter</rs>
+                            <rs type="iconography" ref="#apostle"/>
+                            <rs type="iconography" ref="#male"/>
+                            <rs type="iconography" ref="#martyr"/></p>
                         </decoDesc>
                     </physDesc>
                     <history>
@@ -68,7 +67,9 @@
         </profileDesc>
     </teiHeader>
     <facsimile>
-        <graphic url="..."/>
+         <graphic rend="primary" url="001-001-01.JPG"><desc></desc></graphic>
+        <graphic url="001-001-02.JPG"><desc></desc></graphic>
+        <graphic url="001-001-03.JPG"><desc></desc></graphic>
     </facsimile>
     <text>
         <body>
@@ -78,17 +79,17 @@
                  </ab>
             </div>
             <div type="apparatus">
-               <p>PENDING</p>
+               <p>n/a</p>
             </div>
             <div type="translation">
-                <p>PENDING</p>
+                <p>Saint Peter</p>
             </div>
             <div type="commentary">
-                <p>PENDING</p>
+                <p>No comment</p>
             </div>
             <div type="bibliography">
                  <listBibl>
-                <bibl>PENDING</bibl>
+                <bibl>Unpublished</bibl>
                 </listBibl>
                 <p>bibliography of previous editions, discussion, etc.</p>
             </div>
