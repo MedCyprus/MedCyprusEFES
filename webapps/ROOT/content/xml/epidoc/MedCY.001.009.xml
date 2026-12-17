@@ -26,16 +26,16 @@
                                 <support>
                                     <rs type="inscription-support">
                                         <rs type="execution">Painted</rs> on a <material>plastered</material> <objectType>wall surface</objectType>. Well preserved.</rs>
-                                    <rs type="placement-building" ref="#naos">Naos, north crossarm, east wall, first figure from the right</rs>
+                                    <rs type="placement-building" ref="#naos">Naos, north crossarm, east wall, next to Saint Nicholas</rs>
                                     <dimensions><height>n/a</height></dimensions>
                                 </support>
                             </supportDesc>
                             <layoutDesc>
-                                <layout>On either side of the figure 's head</layout>
+                                <layout>On either side of the figure's head</layout>
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote>White majuscule letters against blue background. Character size varies. ΑΡ joined in ligature. Accents and breathings systematic. Letter height: <height unit="cm">2-3</height>
+                            <handNote>White majuscule letters against blue background. Character size varies. ΑΡ joined in ligature. Systematic use of triangular serifs. Accents and breathings systematic. Letter height: <height unit="cm">2-3</height>
                             </handNote>
                         </handDesc>
                          <decoDesc>
@@ -69,6 +69,8 @@
     </teiHeader>
     <facsimile>
         <graphic rend="primary" url="001-009-01.JPG"><desc></desc></graphic>
+       <graphic url="001-009-02.jpg"><desc></desc></graphic>
+       <graphic url="001-009-03.jpg"><desc></desc></graphic>
     </facsimile>
     <text>
         <body>
