@@ -25,7 +25,7 @@
                             <supportDesc>
                                 <support>
                                     <rs type="inscription-support">
-                                        <rs type="execution">Painted</rs> on a <material>plastered</material> <objectType>wall surface</objectType></rs>
+                                        <rs type="execution">Painted</rs> on a <material>plastered</material> <objectType>wall surface. </objectType>Poorly preserved.</rs>
                                     <rs type="placement-building" ref="#dome">Central dome, cornice, southeast</rs>
                                     <dimensions><height>n/a</height></dimensions>
                                 </support> 
@@ -49,7 +49,7 @@
                         </origin>
                         <provenance when="2022">
                         </provenance>    
-                        <provenance type="observed" resp="#tp">24/08/2022</provenance>
+                        <provenance type="observed" resp="#tp">26/08/2022</provenance>
                     </history>
                 </msDesc>
             </sourceDesc>
@@ -60,12 +60,13 @@
                     <term type="textType" key="doc17" ref="https://ontology.inscriptiones.org/type_of_inscription/Unable_to_determine">unknown</term>
                 </keywords>
             </textClass>
-            <creation>transcription (Th. Petrou), publication</creation>
+            <creation>transcription (Th. Petrou, G. Apeitos), publication, archival photos (Department of Antiquities, Cyprus, Photographic Archive), <ptr target="FouliasHadjichristodoulou2019"/></creation>
         </profileDesc>
     </teiHeader>
     <facsimile>
-        <graphic url="..."/>
-    </facsimile>
+         <graphic rend="primary" url="015-001-01.jpg"><desc>(© Foulias-Hadjichristodoulou 2019, 72)</desc></graphic>
+        <graphic url="015-001-02.jpg"><desc>(© Department of Antiquities, Cyprus)</desc></graphic>
+             </facsimile>
     <text>
         <body>
             <div type="edition" xml:space="preserve" xml:lang="grc">
@@ -77,14 +78,14 @@
                <p>PENDING</p>
             </div>
             <div type="translation">
-                <p>PENDING</p>
+                <p>Not usefully translated</p>
             </div>
             <div type="commentary">
-                <p>PENDING</p>
+                <p>No comment</p>
             </div>
             <div type="bibliography">
                  <listBibl>
-                <bibl>PENDING</bibl>
+                <bibl><ptr target="#FouliasHadjichristodoulou2019"/>, <citedRange>72</citedRange></bibl>
                 </listBibl>
                 <p>bibliography of previous editions, discussion, etc.</p>
             </div>
