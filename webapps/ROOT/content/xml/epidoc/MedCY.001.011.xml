@@ -9,7 +9,7 @@
             </titleStmt>
             <publicationStmt>
                 <authority>University of Cyprus - MedCyprus</authority>
-                <idno type="filename">MedCY.001.010</idno>
+                <idno type="filename">MedCY.001.011</idno>
                 <availability>
                   <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attributions-NonCommercial-ShareAlike 4.0 International License</licence>    
                 </availability>
@@ -68,7 +68,7 @@
         </profileDesc>
     </teiHeader>
     <facsimile>
-        <graphic rend="primary" url="001-010-01.JPG"><desc></desc></graphic>
+        <graphic rend="primary" url="001-011-01.JPG"><desc></desc></graphic>
     </facsimile>
     <text>
         <body>
