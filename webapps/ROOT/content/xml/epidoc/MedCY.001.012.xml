@@ -2,7 +2,7 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>Dedicatory inscription (?) / Invocation (?)</title>
+                <title>Invocation(?)</title>
                 <editor xml:id="tp">Theocharis Petrou</editor>
                 <editor xml:id="mx">Maria Xenaki</editor>
                 <editor xml:id="mgp"> Maria G. Parani</editor>
@@ -61,9 +61,7 @@
         <profileDesc>
             <textClass>
                 <keywords>
-                    <term type="textType" key="doc17" ref="https://ontology.inscriptiones.org/type_of_inscription/Unable_to_determine">unknown</term>
-                    <term type="textType" key="doc1">dedicatory(?)</term>
-                    <term type="textType" key="doc11">invocation</term>
+                    <term type="textType" key="doc11">invocation(?)</term>
                 </keywords>
             </textClass>
             <creation>transcription (Th. Petrou)</creation>
