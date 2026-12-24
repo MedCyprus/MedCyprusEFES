@@ -25,7 +25,7 @@
                             <supportDesc>
                                 <support>
                                     <rs type="inscription-support">
-                                        <rs type="execution">Painted</rs> on a <material>plastered</material> <objectType>wall surface</objectType></rs>
+                                        <rs type="execution">Painted</rs> on a <material>plastered</material> <objectType>wall surface. </objectType>Poorly preserved.</rs>
                                     <rs type="placement-building" ref="#bema">Bema, apse, semicylindrical wall, upper register, under the cornice</rs>
                                     <dimensions><height>n/a</height></dimensions>
                                 </support> 
@@ -35,7 +35,7 @@
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote>PENDING. 
+                            <handNote>White majuscule letters against red background.
                             </handNote>
                         </handDesc>
                          <decoDesc>
@@ -45,11 +45,11 @@
                     <history>
                         <origin>
                             <origPlace ref="locations.xml#Kiti" n="1st">Kiti, Panagia Angeloktiste</origPlace>
-                            <origDate notBefore="1234" notAfter="1266" precision="medium" evidence="artistic-style">Mid-13th century</origDate>
+                            <origDate notBefore="1201" notAfter="1300" precision="medium" evidence="artistic-style">13th century</origDate>
                         </origin>
                         <provenance when="2022">
                         </provenance>    
-                        <provenance type="observed" resp="#tp">14/04/2022</provenance>
+                        <provenance type="observed" resp="#tp">15/04/2022, 06/06/2025</provenance>
                     </history>
                 </msDesc>
             </sourceDesc>
@@ -60,12 +60,33 @@
                     <term type="textType" key="doc17" ref="https://ontology.inscriptiones.org/type_of_inscription/Unable_to_determine">unknown</term>
                 </keywords>
             </textClass>
-            <creation>transcription (Th. Petrou), publication</creation>
+            <creation>transcription (Th. Petrou)</creation>
         </profileDesc>
     </teiHeader>
     <facsimile>
-        <graphic url="..."/>
-    </facsimile>
+        <graphic rend="primary" url="028-001-01.JPG"><desc></desc></graphic>
+        <graphic url="0028-001-02.jpg"><desc></desc></graphic>
+        <graphic url="0028-001-03.JPG"><desc></desc></graphic>
+       <graphic url="0028-001-04.JPG"><desc></desc></graphic>
+       <graphic url="0028-001-05.JPG"><desc></desc></graphic>
+       <graphic url="0028-001-06.JPG"><desc></desc></graphic>
+      <graphic url="0028-001-07.JPG"><desc></desc></graphic>
+      <graphic url="0028-001-08.JPG"><desc></desc></graphic>
+      <graphic url="0028-001-09.JPG"><desc></desc></graphic>
+      <graphic url="0028-001-10.JPG"><desc></desc></graphic>
+      <graphic url="0028-001-11.JPG"><desc></desc></graphic>
+      <graphic url="0028-001-12.JPG"><desc></desc></graphic>
+      <graphic url="0028-001-13.JPG"><desc></desc></graphic>
+      <graphic url="0028-001-14.JPG"><desc></desc></graphic>
+      <graphic url="0028-001-15.JPG"><desc></desc></graphic>
+      <graphic url="0028-001-16.JPG"><desc></desc></graphic>
+      <graphic url="0028-001-17.JPG"><desc></desc></graphic>
+      <graphic url="0028-001-18.JPG"><desc></desc></graphic>
+      <graphic url="0028-001-19.JPG"><desc></desc></graphic>
+      <graphic url="0028-001-20.JPG"><desc></desc></graphic>
+      <graphic url="0028-001-21.JPG"><desc></desc></graphic>
+      <graphic url="0028-001-22.JPG"><desc></desc></graphic>
+      </facsimile>
     <text>
         <body>
             <div type="edition" xml:space="preserve" xml:lang="grc">
@@ -74,17 +95,17 @@
                  </ab>
             </div>
             <div type="apparatus">
-               <p>PENDING</p>
+               <p>n/a</p>
             </div>
             <div type="translation">
-                <p>PENDING</p>
+                <p>Not usefully translated</p>
             </div>
             <div type="commentary">
-                <p>PENDING</p>
+                <p>No comment</p>
             </div>
             <div type="bibliography">
                  <listBibl>
-                <bibl>PENDING</bibl>
+                <bibl>Unpublished</bibl>
                 </listBibl>
                 <p>bibliography of previous editions, discussion, etc.</p>
             </div>
