@@ -2,7 +2,7 @@
     <teiHeader>
         <fileDesc>
             <titleStmt>
-                <title>Virgin</title>
+                <title>Annunciation, Virgin</title>
                 <editor xml:id="tp">Theocharis Petrou</editor>
                 <editor xml:id="mx">Maria Xenaki</editor>
                 <editor xml:id="mgp"> Maria G. Parani</editor>
@@ -38,9 +38,9 @@
                             </handNote>
                         </handDesc>
                          <decoDesc>
-                            <p><rs type="iconography" ref="#Virgin">Virgin</rs>
-                                <rs type="iconography" ref="#female"/>
-                            </p>
+                            <p><rs type="iconography" ref="#Annunciation">Annunciation, Virgin</rs>
+                                  <rs type="iconography" ref="#Virgin"/>
+                                  <rs type="iconography" ref="#christological"/></p>
                         </decoDesc>
                     </physDesc>
                     <history>
