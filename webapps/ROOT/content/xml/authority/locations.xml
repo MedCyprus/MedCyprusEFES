@@ -1191,6 +1191,7 @@
                     <listBibl type="monument">
                         <bibl><ptr target="bibliography.xml#Jeffery1918"/><citedRange>185-87</citedRange></bibl>
                         <bibl><ptr target="bibliography.xml#Gunnis1936"/><citedRange>272-73</citedRange></bibl>
+                        <bibl><ptr target="bibliography.xml#Karageorghis1960"/><citedRange>295-97</citedRange></bibl>
                         <bibl><ptr target="bibliography.xml#ARDAC"/><citedRange>1965, 9; 1972, 14; 1975, 18; 1979, 18; 1983, 20; 1984, 21</citedRange></bibl>
                         <bibl><ptr target="bibliography.xml#Wharton1988"/><citedRange>57</citedRange></bibl>
                         <bibl><ptr target="bibliography.xml#ARDAC"/><citedRange>1995, 19</citedRange></bibl>
