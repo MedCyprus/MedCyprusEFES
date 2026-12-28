@@ -26,7 +26,7 @@
                                     <rs type="inscription-support">
                                         <rs type="execution">Painted</rs> on a <material>plastered</material> <objectType>wall surface. </objectType>Poorly preserved.</rs>
                                     <rs type="placement-building" ref="#hagiasmaconch">Hagiasma conch, south</rs>
-                                    <dimensions><height>n/a</height></dimensions>
+                                    <dimensions unit="cm" scope="text"><height>?</height><width>52-54</width></dimensions>
                                 </support> 
                             </supportDesc>
                             <layoutDesc>
@@ -34,7 +34,7 @@
                             </layoutDesc>
                         </objectDesc>
                         <handDesc>
-                            <handNote>White majuscule letters against blue background. Character size varies. Pi with its horizontal bar crossed. ΤΗ joined in ligature. Systematic use of triangular serifs. Accents and breathings systematic.
+                            <handNote>White majuscule letters against blue background. Character size varies. Pi with its horizontal bar crossed. ΤΗ joined in ligature. Systematic use of triangular serifs. Accents and breathings systematic. Letter height: <height unit="cm">2.5-3</height>
                             </handNote>
                         </handDesc>
                          <decoDesc>
