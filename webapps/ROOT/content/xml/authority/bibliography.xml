@@ -23,8 +23,8 @@
                 <head>Abbreviations</head>
                 
                 <bibl xml:id="ARDAC"><title type="short">ARDAC</title> <title level="j">Annual Report of the Department of Antiquities, Cyprus</title></bibl>
-                <bibl xml:id="BBBS"><title type="short">BBBS</title> <title level="j">Bulletin of British Byzantine Studies</title></bibl>
                 <bibl xml:id="BCH"><title type="short">BCH</title> <title level="j">Bulletin de Correspondance Hellénique</title></bibl>
+                <bibl xml:id="BBBS"><title type="short">BBBS</title> <title level="j">Bulletin of British Byzantine Studies</title></bibl>
                 <bibl xml:id="BMGS"><title type="short">BMGS</title> <title level="j">Byzantine and Modern Greek Studies</title></bibl>
                 <bibl xml:id="DOP"><title type="short">DOP</title> <title level="j">Dumbarton Oaks Papers</title></bibl>
                 <bibl xml:id="EcclesMon"><title type="short">EcclesMon</title> <author><surname>Bakirtzis</surname><forename> Ch.</forename></author>, <author><surname>Philotheou</surname><forename> G.</forename></author>, with <author><surname>Petrou</surname><forename> Th.</forename></author>, <date>2022</date>, <title level="m">Εκκλησιαστικά Μνημεία της Κύπρου. Κατάλογος εκκλησιών συντηρημένων από το Τμήμα Αρχαιοτήτων με χορηγία του Ιδρύματος Α. Γ. Λεβέντη</title>, 2 vols, <pubPlace>Nicosia</pubPlace>. [cited entries by Th. Petrou and G. Philotheou]</bibl>
@@ -168,7 +168,7 @@
                     
                     <bibl xml:id="Kappas2009"><author><surname>Kappas</surname><forename> M.</forename></author>, <date>2009</date>, <title level="u">Η εφαρμογή του σταυροειδούς εγγεγραμμένου στη Μέση και την Ύστερη Βυζαντινή Περίοδο: το παράδειγμα του απλού τετρακιόνιου / τετράστυλου</title>, 2 vols,  <pubPlace>Thessalonike</pubPlace>, available: <ref>https://www.didaktorika.gr/eadd/handle/10442/28554</ref>.</bibl>
                     
-                    <bibl xml:id="Karageorghis1960"><author><surname>Karageorghis</surname> <forename>V.</forename></author>, <date>1960</date>, <title level="a">Chronique des fouilles et découvertes archéologiques à Chypre en 1959</title>, <title level="j">BCH</title> <biblScope unit="volume">84.1</biblScope>, <biblScope unit="page">242-299</biblScope>.</bibl>
+                    <bibl xml:id="Karageorghis1960"><author><surname>Karageorghis</surname> <forename>V.</forename></author>, <date>1960</date>, <title level="a">Chronique des fouilles et découvertes archéologiques à Chypre en 1959</title>, <title level="j">BCH</title> <biblScope unit="volume">84.1</biblScope>, <biblScope unit="page">242-99</biblScope>.</bibl>
                     
                     <bibl xml:id="Klerides2015"><author><surname>Klerides</surname> <forename>N.</forename></author>, <date>2015</date>, <title level="m">Μοναστήρια στην Κύπρο. Θρύλοι και παραδόσεις</title>, 3rd ed., <pubPlace>Nicosia</pubPlace>.</bibl>   
                     
