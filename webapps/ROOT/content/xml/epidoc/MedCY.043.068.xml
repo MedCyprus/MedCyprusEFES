@@ -48,9 +48,9 @@
                             <origPlace ref="locations.xml#Moutoullas" n="1st">Moutoullas, Panagia Church</origPlace>
                             <origDate when="1280-07-30" evidence="internal-date">July 30, 1280</origDate>
                         </origin>                        
-                        <provenance when="2022">
+                        <provenance when="2026">
                         </provenance>    
-                        <provenance type="observed" resp="#tp">22/09/2022</provenance>
+                        <provenance type="observed" resp="#tp">12/12/2026</provenance>
                     </history>
                 </msDesc>
             </sourceDesc>
@@ -65,7 +65,10 @@
         </profileDesc>
     </teiHeader>
     <facsimile>
-         <graphic rend="primary" url="043-068-01.JPG"><desc></desc></graphic>        
+         <graphic rend="primary" url="043-068-01.JPG"><desc></desc></graphic>   
+         <graphic url="043-068-02.JPG"><desc></desc></graphic>     
+         <graphic url="043-068-03.JPG"><desc></desc></graphic>
+         <graphic url="043-068-04.JPG"><desc></desc></graphic>
     </facsimile>
     <text>
         <body>
