@@ -79,10 +79,8 @@
              <cb n="b"/>
                     <lb n="1"/><name type="forename" nymRef="#Ἰωάννης"><expan><abbr rend="supraline"><choice><orig>Ι</orig><reg>Ἰ</reg></choice>ω</abbr><ex>άννης</ex></expan>
                     <lb n="2"/><choice><orig>ο</orig><reg>ὁ</reg></choice> 
-                    <lb n="3"/><addName type="epithet" key="Forerunner">Π
-                    <lb n="4" break="no"/><supplied reason="lost">ρό</supplied>
-                    <lb n="5" break="no"/><supplied reason="lost">δρο</supplied>
-                    <lb n="6" break="no"/><supplied reason="lost">μο</supplied>ς</addName></name></persName> 
+                    <lb n="3"/><addName type="epithet" key="Forerunner"><hi rend="ligature">Π<supplied reason="lost">ρόδρομ
+                    <lb n="4" break="no"/>ος</supplied></hi></addName></name></persName> 
                  </ab>
             </div>
             <div type="apparatus">

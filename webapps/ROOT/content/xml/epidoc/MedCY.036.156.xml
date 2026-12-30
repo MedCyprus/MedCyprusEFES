@@ -67,8 +67,8 @@
         </profileDesc>
     </teiHeader>
     <facsimile>
-         <graphic rend="primary" url="036-156-01.JPG"><desc>Saint John the Forerunner, inscription</desc></graphic>
-        <graphic url="036-156-02.JPG"><desc>Saint John the Forerunner, general view</desc></graphic>
+         <graphic rend="primary" url="036-156-01.JPG"><desc></desc></graphic>
+        <graphic url="036-156-02.JPG"><desc></desc></graphic>
        </facsimile>
     <text>
         <body>
@@ -79,7 +79,8 @@
                  <lb n="2"/><name nymRef="#Ἰωάννης" type="forename"><expan><abbr rend="supraline"><choice><orig>Ἱ</orig><reg>Ἰ</reg></choice>ω</abbr><ex>άννης</ex></expan></name>
                    <cb n="b"/>
                    <lb n="1"/>ὁ
-                    <lb n="2"/><addName type="epithet" key="Forerunner"><expan><abbr rend="supraline">Πρόδ</abbr><ex>ρο</ex><abbr rend="supraline">μ<lb n="3"/><hi rend="ligature">ος</hi></abbr></expan></addName></persName>
+                   <lb n="2"/><addName type="epithet" key="Forerunner"><hi rend="ligature">Πρ</hi>ό<hi rend="ligature">δρ</hi>ο<hi rend="ligature">μ</hi><!--<addName type="epithet" key="Forerunner"><expan><abbr rend="supraline">Πρόδ</abbr><ex>ρο</ex><abbr rend="supraline">μ<lb n="3"/><hi rend="ligature">ος</hi></abbr></expan></addName></persName>-->
+                   <lb n="3" break="no"/><hi rend="ligature">ος</hi></addName></persName>
                 </ab>
             </div>
             <div type="apparatus">
